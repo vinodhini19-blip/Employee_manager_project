@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+  <div class="card">
+
+    <!-- LEFT PANEL -->
+    <div class="left">
+      <h2>Employee Manager</h2>
+
+      <form id="empForm">
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="salary" placeholder="Salary">
+        <input type="text" id="dept" placeholder="Department">
+        <button type="submit">Add Employee</button>
+      </form>
+
+      <div class="actions">
+        <button onclick="showEmployees()">Show Employees</button>
+        <button onclick="deleteEmployee()">Delete Last</button>
+        <button onclick="showAverage()">Average Salary</button>
+        <button onclick="loadAPI()">Load API Employees</button>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right">
+      <h3>Output</h3>
+      <div id="output"></div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
